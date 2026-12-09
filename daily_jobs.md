@@ -1,5 +1,9 @@
 # Daily Jobs Digest
 
+* [ארכיון וובינר - עמוד 3 מתוך 5 - מכון היצוא](https://export.gov.il/college_events_type/webinar/page/3/) — gov.il (score 1.00)
+  
+  Tips for doing business and Canadian business culture; Our Methodology; Q & A. Speaker: David Teffaine is the Director of Partnerships and Business Engagement ...
+
 * [חברת החשמל לישראל בע"מ דוח תקופתי לשנת 2024](https://www.gov.il/BlobFolder/dynamiccollectorresultitem/israelelectric_financial_report_2024_year/he/companies_data_and_reports_israelelectric_financial_report_2024_year.pdf) — gov.il (score 1.00)
   
   Dec 31, 2024 ... ... בגוש דן יוקם צוות בראשות מנכ"ל משרד האנרגיה ובהשתתפות רשות ... דן והחוף, ירושלים והנגב, אגף הנדסת רשת ואגף מנ. יית אנרגיה חכמה ארצי ...
