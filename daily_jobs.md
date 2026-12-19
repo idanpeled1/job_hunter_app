@@ -12,6 +12,10 @@
   
   Jun 23, 2025 ... ... ירושלים בע"מ. 9. שנים. קודמות. הסתייגות. שקמונה חברה ... את הציר הדרומי של טבעת הדרכים מסביב למטרופולין גוש דן, לתקופה של. 25. שנה, עד לשנת. 2031.
 
+* [דין וחשבון על החברות הממשלתיות](https://www.gov.il/BlobFolder/dynamiccollectorresultitem/gca_companies_report_2021/he/gca_reports_gca_companies_report_2021-unaccessible-version.pdf) — gov.il (score 1.00)
+  
+  Dec 31, 2022 ... באזור גוש דן, ובכללן החלטות הדוחות את מועדי סיום הפעלת אתר רדינג והקפאת הקמת שתי ... ירושלים, על. כל מרכיביו בכל תחומי התחבורה, תשתיות ...
+
 * [חברת החשמל לישראל בע"מ](https://www.gov.il/BlobFolder/dynamiccollectorresultitem/israelelectric_financial_report_2022_year/he/companies-reports_israelelectric_financial_report_2022_year.pdf) — gov.il (score 0.50)
   
   ... לגוש דן. לפי הצעת ההחלטה,. הרשות ממליצה לעדכן את תכנית הפיתוח המאושרת. לרשת ההולכה. וההשנאה. לשנים. 2018. –. 2022. ולקבוע תכנית פיתוח לאחר שנת. 2022. לרשת ...
@@ -27,10 +31,6 @@
 * [מניעת נזקי מינים פולשים ושמירה על המגוון הביולוגי - מבקר המדינה](https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2022/2022.5/2022.5-211-Migvan-Biology.pdf) — gov.il (score 0.50)
   
   ... דן, המגנה על טווח רחב של בתי גדול. 27. המשרד להגנת הסביבה,. התוכנית הלאומית ... ירושלים, יכולה להיות השפעה. סביבתית ניכרת על רכיבים אקולוגים כמו עושר ...
-
-* [מניעת נזקי מינים פולשים ושמירה על המגוון הביולוגי - אתר הכנסת](https://fs.knesset.gov.il/24/Committees/24_cs_bg_625911.pdf) — gov.il (score 0.50)
-  
-  ... דן, המגנה על טווח רחב של בתי גדול. 27. המשרד להגנת הסביבה,. התוכנית הלאומית ... ירושלים,. יכולה להיות השפעה. סביבתית ניכרת על רכיבים אקולוגים כמו עושר ...
 
 * [משרד האוצר Ministry of Finance](https://www.gov.il/BlobFolder/reports/financial-reports-2023-main/he/financial-reports_financial-reports-2023-UnAccessibleFile.pdf) — gov.il (score 0.00)
   
