@@ -1,5 +1,9 @@
 # Daily Jobs Digest
 
+* [ארכיון וובינר - עמוד 3 מתוך 5 - מכון היצוא](https://export.gov.il/college_events_type/webinar/page/3/) — gov.il (score 2.00)
+  
+  href="https://export.gov.il/college_events/esg-guide/" rel="bookmark">מדריך ליצואן הישראלי ESG · What's in the webinar: · Program: · Target Audience: · About the ...
+
 * [חברת החשמל לישראל בע"מ דוח תקופתי לשנת 2024 - GOV.IL](https://www.gov.il/BlobFolder/dynamiccollectorresultitem/israelelectric_financial_report_2024_year/he/companies_data_and_reports_israelelectric_financial_report_2024_year.pdf) — gov.il (score 1.00)
   
   Dec 31, 2024 ... ... בגוש דן יוקם צוות בראשות מנכ"ל משרד האנרגיה ובהשתתפות רשות ... דן והחוף, ירושלים והנגב, אגף הנדסת רשת ואגף מנ. יית אנרגיה חכמה ארצי ...
@@ -23,10 +27,6 @@
 * [מניעת נזקי מינים פולשים ושמירה על המגוון הביולוגי - מבקר המדינה](https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2022/2022.5/2022.5-211-Migvan-Biology.pdf) — gov.il (score 0.50)
   
   ... דן, המגנה על טווח רחב של בתי גדול. 27. המשרד להגנת הסביבה,. התוכנית הלאומית ... ירושלים. נמצאו. שני. מוקדים. ;. מאז. אותרו מוקדים. נוספים. באזור. 2011. גליל.
-
-* [מניעת נזקי מינים פולשים ושמירה על המגוון הביולוגי - אתר הכנסת](https://fs.knesset.gov.il/24/Committees/24_cs_bg_625911.pdf) — gov.il (score 0.50)
-  
-  ... דן, המגנה על טווח רחב של בתי גדול. 27. המשרד להגנת הסביבה,. התוכנית הלאומית ... ירושלים,. יכולה להיות השפעה. סביבתית ניכרת על רכיבים אקולוגים כמו עושר ...
 
 * [דוח מדינת ישראל 2023 - GOV.IL](https://www.gov.il/BlobFolder/reports/financial-reports-2023-main/he/financial-reports_financial-reports-2023-AccessibleFile.pdf) — gov.il (score 0.00)
   
